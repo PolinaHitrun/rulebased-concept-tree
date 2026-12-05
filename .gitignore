@@ -1,4 +1,11 @@
 tree_tagger/lib/russian.par
 tree_tagger/lib/russian.par
-venv/
 corpus/**/*.txt
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.html
+*.pdf
+!docs/*.pdf

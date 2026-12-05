@@ -16,17 +16,18 @@ if __name__ == "__main__":
     # раскомментировать при первом запуске
     # nltk.download("punkt_tab") 
 
-    with open("corpus/test/UN_ru.txt", "r") as f:
-        text = f.read()
+    # with open("corpus/test/UN_ru.txt", "r") as f:
+    #     text = f.read()
+    text = "Умная кошка поймала глупую мышь."
     lang = 'ru'
 
     print('tokenizing and cleaning sentences...')
     sentences = sent_tokenize(text)
-    cleaned_sentences = []
-    for s in sentences:
-        s = s.strip().replace("\n", " ").replace("\t", " ").lower()
-        cleaned_sentences.append("".join(ch for ch in s if ch not in (string.punctuation)))
-    sentences = cleaned_sentences
+    # cleaned_sentences = []
+    # for s in sentences:
+    #     s = s.strip().replace("\n", " ").replace("\t", " ").lower()
+    #     cleaned_sentences.append("".join(ch for ch in s if ch not in (string.punctuation)))
+    # sentences = cleaned_sentences
     input_path = os.path.abspath("input.conll")
 
     print('preparing data and annotating...')
